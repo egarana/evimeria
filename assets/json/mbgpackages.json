@@ -1,0 +1,273 @@
+[
+    {
+        "title": "Vivid Vietnam Getaway – 4D3N Cultural Escape",
+        "description": "A quick yet vibrant journey packed with culture, scenic beauty, and unforgettable experiences. Perfect for a short getaway.",
+        "image": "/images/vietnam-4d3n.webp",
+        "prices": [
+            { "price": 338, "currency": "USD", "min_pax": 4 },
+            { "price": 278, "currency": "USD", "min_pax": 6 },
+            { "price": 276, "currency": "USD", "min_pax": 8 },
+            { "price": 235, "currency": "USD", "min_pax": 20 },
+            { "price": 225, "currency": "USD", "min_pax": 25 },
+            { "price": 218, "currency": "USD", "min_pax": 30 }
+        ],
+        "highlights": [
+            "Han River Cruise",
+            "Pink Church",
+            "Coconut Forest",
+            "Marble Mountains",
+            "Golden Bridge",
+            "Linh Ung Pagoda"
+        ],
+        "includes": [
+            "3-star hotel",
+            "Transport",
+            "Entrance tickets",
+            "Meals",
+            "English-speaking guide"
+        ],
+        "excludes": [
+            "Flight tickets",
+            "Travel insurance",
+            "Personal expenses",
+            "Early/late check-in",
+            "Compulsory tipping"
+        ]
+    },
+    {
+        "title": "Charming Vietnam Escape – 6D5N Adventure Awaits",
+        "description": "A vibrant journey filled with culture, stunning landscapes, and unforgettable moments.",
+        "image": "/images/vietnam-6d5n.webp",
+        "prices": [
+            { "price": 665, "currency": "USD", "max_pax": 4 },
+            { "price": 516, "currency": "USD", "max_pax": 6 },
+            { "price": 506, "currency": "USD", "max_pax": 8 },
+            { "price": 409, "currency": "USD", "max_pax": 20 },
+            { "price": 385, "currency": "USD", "max_pax": 25 },
+            { "price": 369, "currency": "USD", "max_pax": 30 }
+        ],
+        "highlights": [
+            "Cat Cat Village",
+            "Stone Church",
+            "Fansipan Mountain (via cable car)",
+            "Incense Village",
+            "Halong Bay Day Cruise"
+        ],
+        "includes": [
+            "3-star accommodation",
+            "All transport",
+            "Entrance tickets",
+            "Meals",
+            "English-speaking guide"
+        ],
+        "excludes": [
+            "Personal expenses",
+            "Flight tickets",
+            "Travel insurance",
+            "Early/late hotel check-in",
+            "Compulsory tipping"
+        ]
+    },
+    {
+        "title": "Escape to Thailand – 4D3N",
+        "description": "Experience the best of Thailand with an exclusive package perfect for family, friends, or a short adventure.",
+        "image": "/images/thailand-4d3n.webp",
+        "prices": [
+            { "price": 3900000, "currency": "IDR", "min_pax": 4 }
+        ],
+        "highlights": [
+            "Nongnooch Village",
+            "Laser Buddha (Khao Chi Chan)",
+            "Pattaya Floating Market",
+            "Wat Arun & Chao Phraya River Cruise",
+            "Asiatique Night Market"
+        ],
+        "includes": [
+            "3★ Hotel (2N Bangkok, 1N Pattaya – Twin Share)",
+            "Meals",
+            "Daily mineral water",
+            "Transport",
+            "Entrance tickets",
+            "Indonesian-speaking guide",
+            "Travel insurance"
+        ],
+        "excludes": [
+            "Tipping guide & driver (USD 5/pax/day)",
+            "Personal expenses",
+            "Optional tours",
+            "Extra meals",
+            "Flight tickets"
+        ]
+    },
+    {
+        "title": "Bali Tour – 3D2N Fun & Affordable Getaway",
+        "description": "Enjoy a memorable holiday in Bali with star-rated hotel accommodation, meals, and visits to Bali’s most iconic destinations.",
+        "image": "/images/bali-3d2n.webp",
+        "prices": [
+            { "price": 2900000, "currency": "IDR", "max_pax": 2 },
+            { "price": 2500000, "currency": "IDR", "max_pax": 4 },
+            { "price": 2050000, "currency": "IDR", "max_pax": 6 }
+        ],
+        "highlights": [
+            "Tanah Lot Temple",
+            "Kuta Beach",
+            "Karang Kurnia",
+            "The Blooms Garden",
+            "Ulun Danu Beratan Temple",
+            "Pod Chocolate Factory",
+            "Krisna Souvenir Center"
+        ],
+        "includes": [
+            "Entrance tickets",
+            "Private driver & fuel",
+            "Airport pick-up",
+            "3 meals/day",
+            "3–4 star hotel accommodation"
+        ],
+        "excludes": [
+            "Tipping for guide & driver",
+            "Personal expenses",
+            "Optional tours",
+            "Extra meals",
+            "Flight tickets"
+        ]
+    },
+    {
+        "title": "Bali Tour – 2D1N Short & Sweet Getaway",
+        "description": "A perfect quick escape in Bali with top attractions, meals, and comfortable hotel accommodation.",
+        "image": "/images/bali-2d1n.webp",
+        "prices": [
+            { "price": 1950000, "currency": "IDR", "max_pax": 2 },
+            { "price": 1800000, "currency": "IDR", "max_pax": 3 },
+            { "price": 1675000, "currency": "IDR", "max_pax": 4 },
+            { "price": 1575000, "currency": "IDR", "max_pax": 5 },
+            { "price": 1450000, "currency": "IDR", "max_pax": 6 }
+        ],
+        "highlights": [
+            "Tanah Lot Temple",
+            "Kuta Beach",
+            "Krisna Souvenir Center",
+            "Watersport Activities"
+        ],
+        "includes": [
+            "Entrance tickets",
+            "Private driver & fuel",
+            "Airport pick-up",
+            "3 meals per day",
+            "3–4 star hotel accommodation"
+        ],
+        "excludes": [
+            "Tipping for guide & driver",
+            "Personal expenses",
+            "Optional tours",
+            "Extra meals",
+            "Flight tickets"
+        ]
+    },
+    {
+        "title": "Bali Ultimate Tour – 4D3N",
+        "description": "Explore more and relax more with this ultimate Bali package covering beaches, temples, and cultural spots.",
+        "image": "/images/bali-ultimate-4d3n.webp",
+        "prices": [
+            { "price": 3650000, "currency": "IDR", "min_pax": 2 },
+            { "price": 3525000, "currency": "IDR", "min_pax": 3 },
+            { "price": 3450000, "currency": "IDR", "min_pax": 4 },
+            { "price": 3250000, "currency": "IDR", "min_pax": 5 },
+            { "price": 2950000, "currency": "IDR", "min_pax": 6 }
+        ],
+        "highlights": [
+            "Kuta Beach",
+            "Penglipuran Village",
+            "Kintamani Highland",
+            "Tirta Empul Temple",
+            "Watersport Activities",
+            "Melasti Beach",
+            "Uluwatu Temple",
+            "Karang Kurnia",
+            "Krisna Souvenir Center"
+        ],
+        "includes": [
+            "Entrance tickets",
+            "Private driver & fuel",
+            "Airport pick-up",
+            "3 meals per day",
+            "3–4 star hotel accommodation"
+        ],
+        "excludes": [
+            "Tipping for guide & driver",
+            "Personal expenses",
+            "Optional tours",
+            "Extra meals",
+            "Flight tickets"
+        ]
+    },
+    {
+        "title": "Custom Bali Tour – 1 Day",
+        "description": "Your itinerary, your choice. Beaches, temples, culture, or adventure activities tailored just for you.",
+        "image": "/images/bali-custom-1d.webp",
+        "prices": [
+            { "price": 1200000, "currency": "IDR", "min_pax": 2 }
+        ],
+        "includes": [
+            "Entrance tickets",
+            "Private driver & fuel",
+            "Airport pick-up",
+            "3 meals per day",
+            "3–4 star hotel accommodation"
+        ],
+        "excludes": [
+            "Tipping for guide & driver",
+            "Personal expenses",
+            "Optional tours",
+            "Extra meals",
+            "Flight tickets"
+        ]
+    },
+    {
+        "title": "Banyuwangi Adventure Tour – 2D1N",
+        "description": "Discover the natural beauty and unique landscapes of Banyuwangi in this exciting package.",
+        "image": "/images/banyuwangi-2d1n.webp",
+        "prices": [
+            { "price": 1760000, "currency": "IDR", "min_pax": 2 },
+            { "price": 1375000, "currency": "IDR", "min_pax": 3 },
+            { "price": 1090000, "currency": "IDR", "min_pax": 4 },
+            { "price": 1065000, "currency": "IDR", "min_pax": 5 },
+            { "price": 1005000, "currency": "IDR", "min_pax": 6 },
+            { "price": 995000, "currency": "IDR", "min_pax": 7 },
+            { "price": 910000, "currency": "IDR", "min_pax": 8 },
+            { "price": 905000, "currency": "IDR", "min_pax": 9 },
+            { "price": 840000, "currency": "IDR", "min_pax": 10 }
+        ],
+        "highlights": [
+            "Djawatan Forest",
+            "Bekol Savanna",
+            "Bama Beach",
+            "Mangrove Trail",
+            "Ijen Crater"
+        ],
+        "includes": [
+            "Entrance tickets",
+            "Private driver & fuel",
+            "3 meals per day",
+            "3–4 star hotel accommodation"
+        ],
+        "excludes": [
+            "Tipping for guide & driver",
+            "Personal expenses",
+            "Optional tours",
+            "Extra meals",
+            "Flight tickets"
+        ]
+    },
+    {
+        "title": "Driver License Service",
+        "description": "Get your driver license hassle-free with professional assistance. We guide you through the application and test process.",
+        "image": "/images/driver-license.webp",
+        "price": { "amount": 2500000, "currency": "IDR" },
+        "details": [
+            "Copy of passport required",
+            "Driving license valid for 5 years",
+            "Biometric record required at the police office (must be done in person)"
+        ]
+    }
+]

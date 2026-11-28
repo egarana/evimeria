@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+html, body {
+    @apply bg-white text-zinc-700;
+}
+
+.btn-primary {
+    @apply hover:!cursor-pointer text-white text-xs tracking-wide font-semibold uppercase inline-flex items-center px-5 py-4 bg-blue-950 border border-transparent rounded-xs hover:bg-blue-900 focus:bg-zinc-700 active:bg-zinc-700 disabled:bg-zinc-300/80 disabled:text-white disabled:border-gray-300/80 disabled:hover:cursor-default;
+    svg {
+        @apply w-5 h-5 fill-white;
+    }
+    &.btn-contact {
+        @apply lowercase text-sm space-x-2;
+        svg {
+            @apply h-6 w-6;
+        }
+    }
+}
+
+.btn-secondary {
+    @apply hover:!cursor-pointer text-gray-700 text-xs tracking-wide font-semibold uppercase inline-flex items-center px-5 py-4 bg-white border border-gray-300 rounded-xs hover:bg-gray-100 focus:bg-gray-200 active:bg-gray-300 disabled:bg-zinc-300/80 disabled:text-white disabled:border-gray-300/80 disabled:hover:cursor-default;
+}
+
+button {
+    @apply hover:!cursor-pointer disabled:!cursor-not-allowed;
+}
+
+/*  COMPONENTS - NAVIGATION.VUE  */
+
+#navigation {
+    @apply sticky top-0 w-full z-40;
+}
+
+.navigation-container {
+    @apply bg-white border-b border-zinc-200 w-full transition-all ease-in-out duration-150;
+    &.not-scrolled {
+        @apply !bg-transparent !border-none;
+        .menu-container {
+            .navlink {
+                @apply lg:text-white lg:opacity-100 lg:hover:underline lg:underline-offset-2;
+            }
+        }
+        svg {
+            @apply !fill-white;
+        }
+    }
+}
+
+.menu-container {
+    @apply transition-all ease-in-out duration-150;
+}
+
+.navlink {
+    @apply block text-sm px-4 py-2 hover:bg-zinc-100 lg:py-0 lg:px-0 lg:text-[15px] lg:font-medium lg:shrink-0 lg:opacity-50 lg:hover:opacity-100 lg:hover:bg-transparent;
+}
+
+/*  COMPONENTS - FOOTER.VUE  */
+
+.footer-social-icon {
+    @apply w-5 h-5 opacity-50 hover:opacity-100;
+    svg {
+        @apply block;
+    }
+}
+
+.footer-logo-container {
+    svg {
+        @apply block h-16 lg:h-[90px];
+    }
+}
+
+.social-link {
+    @apply block text-sm hover:underline;
+}
+
+.cc-container {
+    @apply shrink-0 w-10 h-6 border border-zinc-200 bg-white px-1 rounded-[3px];
+    svg {
+        @apply block h-full w-full;
+    }
+}
+
+.bank-container {
+    @apply shrink-0 w-10 h-6 border border-zinc-200 bg-white px-1 rounded-[3px];
+    svg {
+        @apply block h-full w-full;
+    }
+}
+
+/*  Home - Testimonial */
+
+.f-carousel {
+    @apply -mx-6 md:-mx-3;
+}
